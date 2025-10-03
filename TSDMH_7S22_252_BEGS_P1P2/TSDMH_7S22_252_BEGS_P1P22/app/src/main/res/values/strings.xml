@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TSDMH_7S22_252_CINM_P1P67</string>
+
+    <string name="p1t1">OPERACIONES MATEMATICAS</string>
+    <string name="l1">INGRESE EL PRIMER NUMERO</string>
+    <string name="h1">AQUI EL PRIMER  NUMERO</string>
+    <string name="l2">AQUI EL SEGUNDO NUMERO</string>
+    <string name="h2">EL RESULTADO DE LA OPERACION ES:</string>
+    <string name="btnresul">RESULTADO</string>
+
+
+
+</resources>
